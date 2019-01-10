@@ -4,7 +4,7 @@
 
 $0. But, you have to apply to attend and all spots are limited. (See next FAQ for more.) In addition, you will have to find your own support for travel and lodging.
 
-### Wait, I have to apply to attend a conference? What's that about?
+### Wait, I have to [apply](https://iastate.qualtrics.com/jfe/form/SV_b45oWxx4lIt8NMh) to attend a conference? What's that about?
 
 There are several reasons that we have you apply to attend this conference instead of just registering and paying a fee. First and foremost, this is an independent event organized by a dedicated group of individuals with full-time jobs. We don't have an established organization dedicated to putting on events like this. All the money we get from sponsors will go directly toward putting on the unconference. That being said, free money is not easy to come by, so we have to keep costs low. The easiest way to do that is by limiting the number of participants. 
 
@@ -18,7 +18,7 @@ Ah, yes. You've noticed that Vermont doesn't have any coastline, so is *technica
 
 ### Cool logo! How'd you make that, Photoshop? 
 
-Nope, R! Thanks to the [magick](https://cran.r-project.org/web/packages/magick/vignettes/intro.html) package. Also, our website was made with the [blogdown](https://bookdown.org/yihui/blogdown/) R package. The R logo is © 2016 The R Foundation, used with permission under the [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/). Code to recreate our logo is [here](https://github.com/uncoast-unconf/uu-2019/blob/master/code/logo-design.R). 
+Nope, R! Thanks to the [magick](https://cran.r-project.org/web/packages/magick/vignettes/intro.html) package. Also, our [website](http://uuconf.rbind.io/) was made with the [blogdown](https://bookdown.org/yihui/blogdown/) R package. The R logo is © 2016 The R Foundation, used with permission under the [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/). Code to recreate our logo is [here](https://github.com/uncoast-unconf/uu-2019/blob/master/code/logo-design.R). 
 
 
 
