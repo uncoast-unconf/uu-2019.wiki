@@ -14,7 +14,7 @@ Finally, the goal of the unconf is collaboration *in real time*. We want to ensu
 
 ### What about Vermont? 
 
-Ah, yes. You've noticed that Vermont doesn't have any coastline, so is *technically* an uncoastal state. We thought about this, too. When the average American refers to the "East Coast," Vermont is decidedly in that group, while Iowa, Illinois, Ohio, Tennessee, Colorado, etc. are decidedly *not*. We chose not to include Vermont in the logo. This made for a prettier and simpler logo. No shade to Vermont. 
+Ah, yes. You've noticed that Vermont doesn't have any coastline, so is *technically* an uncoastal state. We thought about this, too. When the average American refers to the "East Coast," Vermont is decidedly in that group, while Iowa, Illinois, Ohio, Tennessee, Colorado, etc. are decidedly *not*. So, we chose not to include Vermont in the logo. This made for a prettier and simpler logo. No shade to Vermont. 
 
 ### Cool logo! How'd you make that, Photoshop? 
 
