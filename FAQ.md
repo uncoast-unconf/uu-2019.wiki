@@ -1,0 +1,25 @@
+# Frequently Asked Questions 
+
+### What's the registration fee? 
+
+$0. But, you have to apply to attend and all spots are limited. (See next FAQ for more.) In addition, you will have to find your own support for travel and lodging.
+
+### Wait, I have to apply to attend a conference? What's that about?
+
+There are several reasons that we have you apply to attend this conference instead of just registering and paying a fee. First and foremost, this is an independent event organized by a dedicated group of individuals with full-time jobs. We don't have an established organization dedicated to putting on events like this. All the money we get from sponsors will go directly toward putting on the unconference. That being said, free money is not easy to come by, so we have to keep costs low. The easiest way to do that is by limiting the number of participants. 
+
+The second primary reason for the application process is to make sure we get a diverse group of participants that represent the larger uncoastal #rstats community. This means getting folks from academia, industry, and government in a wide array of application fields. It also means getting a wide variety of skillsets, whether you are newer to R or have been using it for 20 years. We are committed to diversity in every sense, and so we also strongly encourage applications from those who identify as women, people of color, LGBTQ+, differently-abled, and/or other underrepresented minorities in data science and the R community. We are committed to gender parity, and we will strive for that 50-50 balance: 50% men and 50% women and other genders.
+
+Finally, the goal of the unconf is collaboration *in real time*. We want to ensure we get a group of people that can work on teams, not several dozen individuals working on several dozen projects independently (while wearing noise-cancelling headphones). We are doing this event to connect and grow our community and to get to know one another. Please only apply if building our community is something you value. 
+
+### What about Vermont? 
+
+Ah, yes. You've noticed that Vermont doesn't have any coastline, so is *technically* an uncoastal state. We thought about this, too. When the average American refers to the "East Coast," Vermont is decidedly in that group, while Iowa, Illinois, Ohio, Tennessee, Colorado, etc. are decidedly *not*. We chose not to include Vermont in the logo. This made for a prettier and simpler logo. No shade to Vermont. 
+
+### Cool logo! How'd you make that, Photoshop? 
+
+Nope, R! Thanks to the [magick](https://cran.r-project.org/web/packages/magick/vignettes/intro.html) package. Also, our website was made with the [blogdown](https://bookdown.org/yihui/blogdown/) R package. The R logo is © 2016 The R Foundation, used with permission under the [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/). Code to recreate our logo is [here](https://github.com/uncoast-unconf/uu-2019/blob/master/code/logo-design.R). 
+
+
+
+ 
