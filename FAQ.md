@@ -18,7 +18,7 @@ Ah, yes. You've noticed that Vermont doesn't have any coastline, so is *technica
 
 ### Cool logo! How'd you make that, Photoshop? 
 
-Nope, R! Thanks to the [magick](https://cran.r-project.org/web/packages/magick/vignettes/intro.html) package. Also, our [website](http://uuconf.rbind.io/) was made with the [blogdown](https://bookdown.org/yihui/blogdown/) R package. The R logo is © 2016 The R Foundation, used with permission under the [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/). Code to recreate our logo is [here](https://github.com/uncoast-unconf/uu-2019/blob/master/code/logo-design.R). 
+Nope, R! Thanks to the [magick](https://cran.r-project.org/web/packages/magick/vignettes/intro.html) package. Also, our [website](http://uuconf.rbind.io/) was made with the [blogdown](https://bookdown.org/yihui/blogdown/) R package. The R logo is © 2016 The R Foundation, used with permission under the [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/legalcode). Code to recreate our logo is [here](https://github.com/uncoast-unconf/uu-2019/blob/master/code/logo-design.R). 
 
 
 
