@@ -12,6 +12,10 @@ The second primary reason for the application process is to make sure we get a d
 
 Finally, the goal of the unconf is collaboration *in real time*. We want to ensure we get a group of people that can work on teams, not several dozen individuals working on several dozen projects independently (while wearing noise-cancelling headphones). We are doing this event to connect and grow our community and to get to know one another. Please only apply if building our community is something you value. 
 
+### What is the deadline to apply? 
+
+February 4, 2019, at 5pm America/Chicago time. 
+
 ### What about Vermont? 
 
 Ah, yes. You've noticed that Vermont doesn't have any coastline, so is *technically* an uncoastal state. We thought about this, too. When the average American refers to the "East Coast," Vermont is decidedly in that group, while Iowa, Illinois, Ohio, Tennessee, Colorado, etc. are decidedly *not*. So, we chose not to include Vermont in the logo. This made for a prettier and simpler logo. No shade to Vermont. 
