@@ -2,7 +2,7 @@
 
 ### What's the registration fee? 
 
-$0. But, you have to apply to attend and all spots are limited. (See next FAQ for more.) In addition, you will have to find your own support for travel and lodging.
+$0. But, you have to apply to attend and all spots are limited. (See next FAQ for more.) In addition, plan on finding your own support for travel and lodging.
 
 ### Wait, I have to [apply](https://iastate.qualtrics.com/jfe/form/SV_b45oWxx4lIt8NMh) to attend a conference? What's that about?
 
@@ -15,6 +15,14 @@ Finally, the goal of the unconf is collaboration *in real time*. We want to ensu
 ### What is the deadline to apply? 
 
 February 4, 2019, at 5pm America/Chicago time. 
+
+### Whoa, [so-and-so] is gonna be there? I don't even feel qualified to apply...
+
+Yes, they are gonna be there! Isn't that exciting! And you deserve to be there just as much as them. Please apply! We are looking for a diverse group. (See previous FAQs.) We are looking for people, not qualifications. Just be yourself (and be honest) on your application. 
+
+### Do I have to use RStudio? 
+
+You can use whatever you want, as long as R is there somewhere. 
 
 ### What about Vermont? 
 
