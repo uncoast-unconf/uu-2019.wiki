@@ -18,7 +18,7 @@ February 4, 2019, at 5pm America/Chicago time.
 
 ### Whoa, [so-and-so] is gonna be there? I don't even feel qualified to apply...
 
-Yes, they are gonna be there! Isn't that exciting! And you deserve to be there just as much as them. Please apply! We are looking for a diverse group. (See previous FAQs.) We are looking for people, not qualifications. Just be yourself (and be honest) on your application. 
+Yes, they are gonna be there! Isn't that exciting?! And **you** deserve to be there just as much as them. Please apply! We are looking for a diverse group. (See previous FAQs.) We are looking for people, not qualifications. Just be yourself (and be honest) on your application. The only solid qualification is that you are comfortable working in R in some capacity. 
 
 ### Do I have to use RStudio? 
 
