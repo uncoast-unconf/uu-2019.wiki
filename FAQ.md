@@ -1,5 +1,21 @@
 # Frequently Asked Questions 
 
+### What time does the day zero workshop start? 
+
+10:00 am
+
+### What time do the other days start? 
+
+8:30 am. The first day will run all day, and all meals will be provided. The second day will run until the late afternoon, with a group dinner at a restaurant TBD.  
+
+### Is it too late to register? 
+
+Yes. If you missed the application, please keep us in mind in the future! 
+
+### Where did you get this idea from? 
+
+[rOpenSci](https://ropensci.org/). They've hosted several events like this, and the organizers of this conference loved them so much we wanted to recreate it in our neck of the woods. 
+
 ### What's the registration fee? 
 
 $0. But, you have to apply to attend and all spots are limited. (See next FAQ for more.) In addition, plan on finding your own support for travel and lodging.
