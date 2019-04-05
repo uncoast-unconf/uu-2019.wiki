@@ -9,7 +9,7 @@ See more information [here](https://github.com/uncoast-unconf/uu-2019-day-zero).
 - 12pm: Break for lunch (provided) 
 - 1pm: Continue the day zero workshop 
 - 5pm: Day Zero ends.
-- 6pm: Meet at Jethro's BBQ - Johnston for dinner. (We have a large group room reserved.) 
+- 6pm: Meet at [Jethro's BBQ - Johnston](https://goo.gl/maps/zuDkaE5fHMQ2) for dinner. (We have a large group room reserved.) 
 
 ### Day One: April 15th
 
