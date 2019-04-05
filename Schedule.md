@@ -1,4 +1,4 @@
-Here is a rough draft of the schedule. As this is an Unconf, schedule is largely dictated by participants, but we have some coming and going times that are subject to change.
+Here is a rough draft of the schedule. As this is an Unconf, schedule is largely dictated by participants, but we have some general coming and going times below. 
 
 ### Day Zero: April 14th
 
