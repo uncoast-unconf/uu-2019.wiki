@@ -8,7 +8,8 @@ See more information [here](https://github.com/uncoast-unconf/uu-2019-day-zero).
 - 10am: Day Zero workshops begin 
 - 12pm: Break for lunch (provided) 
 - 1pm: Continue the day zero workshop 
-- 5pm: Break for dinner (not provided at another location TBD) 
+- 5pm: Day Zero ends.
+- 6pm: Meet at Jethro's BBQ - Johnston for dinner. (We have a large group room reserved.) 
 
 ### Day One: April 15th
 
@@ -30,4 +31,5 @@ See more information [here](https://github.com/uncoast-unconf/uu-2019-day-zero).
 - After lunch: continue to work on projects
 - 3:30pm: prepare your project for "reporting out." This may involve a demo of your Shiny app or presenting your work in the README file of your github repo. 
 - 4:00pm: Reporting out of projects. Each project will only have 5 minutes, though this is subject to change according to how many projects there are. 
-- 5:30pm: Vacate space. (Optional) Meet for dinner (not provided) at another location for folks leaving the next morning. 
+- 5:00pm: Vacate space. 
+- 5:30pm: (Optional) Meet for dinner (not provided) at [St. Kilda](https://goo.gl/maps/LvUNCNw9sPB2). 
